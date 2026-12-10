@@ -1,4 +1,3 @@
-
 const hours El = document.getElementById('hours');
 const minutes El = document.getElementById('minutes');
 const secondsEl = document.getElementById('seconds');
