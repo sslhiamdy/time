@@ -1,5 +1,5 @@
-const hours El = document.getElementById('hours');
-const minutes El = document.getElementById('minutes');
+const hoursEl = document.getElementById('hours');
+const minutesEl = document.getElementById('minutes');
 const secondsEl = document.getElementById('seconds');
 
 const startBtn = document.getElementById('start-continue');
