@@ -61,5 +61,5 @@ stopBtn.addEventListener('click', () => {
 
   startBtn.style.opacity = '0.5';
   stopBtn.style.opacity = '1';
-  startBtn.textContent = 'Продовжити";
+  startBtn.textContent = 'Продовжити';
 });
