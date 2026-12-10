@@ -1,14 +1,14 @@
 
-const hours El document.getElementById('hours');
-const minutes El document.getElementById('minutes');
-const secondsEl document.getElementById('seconds');
+const hours El = document.getElementById('hours');
+const minutes El = document.getElementById('minutes');
+const secondsEl = document.getElementById('seconds');
 
-const startBtn document.getElementById('start-continue');
-const stopBtn document.getElementById('stop');
+const startBtn = document.getElementById('start-continue');
+const stopBtn = document.getElementById('stop');
 
 
-let hours 0;
-let minutes 0;
+let hours = 0;
+let minutes = 0;
 let seconds = 0;
 let timerInterval = null;
 
@@ -21,18 +21,18 @@ function formatTime(value) {
 function updateTimer() {
   seconds++;
 
-if (seconds == 60) {
+if (seconds === 60) {
   seconds = 0;
   minutes++;
 
   if (minutes === 60) {
-    minutes 0;
+    minutes = 0;
     hours++;
    }
   }
 
 
-  secondsEl.textContent formatTime(seconds);
+  secondsEl.textContent = formatTime(seconds);
   minutes El.textContent = formatTime(minutes)
   hoursEl.textContent = formatTime(hours);
 }
