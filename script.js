@@ -33,7 +33,7 @@ if (seconds === 60) {
 
 
   secondsEl.textContent = formatTime(seconds);
-  minutes El.textContent = formatTime(minutes)
+  minutesEl.textContent = formatTime(minutes)
   hoursEl.textContent = formatTime(hours);
 }
 
